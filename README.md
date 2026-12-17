@@ -87,7 +87,7 @@ Through this project, I gained practical experience in:
 
 👨‍💻 Developer
 
-Ankit Soni
+Pragati Soni
 
 B.Tech – Computer Science and Engineering
 
