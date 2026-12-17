@@ -1,0 +1,88 @@
+
+ 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Add Student</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h2>Student Management</h2>
+        <span>Admin Panel</span>
+    </header>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+
+            <h3>Menu</h3>
+
+            <a href="index.html">Dashboard</a>
+            <a href="add-student.html">Add Student</a>
+            <a href="students.html">Students</a>
+            <a href="attendance.html">Attendance</a>
+            <a href="courses.html">Courses</a>
+            <a href="results.html">Results</a>
+            <a href="delete-student.html">delete Student</a>
+        </aside>
+
+        <main class="content">
+
+            <h1>Register New Student</h1>
+
+<form id="studentForm">
+
+    <label>Full Name</label>
+    <input type="text" id="name" required>
+
+    <label>Enrollment Number</label>
+    <input type="text" id="enrollment" required>
+
+    <label>Email Address</label>
+    <input type="email" id="email" required>
+
+    <label>Mobile Number</label>
+    <input type="tel" id="phone" required>
+
+    <label>Course</label>
+    <select id="course" required>
+        <option value="">Select Course</option>
+        <option value="B.Tech CSE">B.Tech CSE</option>
+        <option value="BCA">BCA</option>
+        <option value="MCA">MCA</option>
+    </select>
+
+    <label>Semester</label>
+    <select id="semester" required>
+        <option value="">Select Semester</option>
+        <option value="1">1st Semester</option>
+        <option value="2">2nd Semester</option>
+        <option value="3">3rd Semester</option>
+        <option value="4">4th Semester</option>
+        <option value="5">5th Semester</option>
+        <option value="6">6th Semester</option>
+        <option value="7">7th Semester</option>
+        <option value="8">8th Semester</option>
+    </select>
+
+    <button type="submit">Register Student</button>
+
+</form>
+
+<p id="message"></p>
+
+<script type="module" src="JS/add-student.js"></script>
+
+        
+
+               
+</body>
+</html>

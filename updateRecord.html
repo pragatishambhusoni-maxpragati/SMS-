@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Student</title>
+
+      <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+   
+  <div class="navbar">
+    <h2 >Update Student Record</h2>
+  </div>
+
+  
+  <div class="detail">
+       <h3>Steps to follow....</h3>
+      <p>1.Enter the Enrollment,and search.  </p>
+      <p>2.When record appears ,update record</p>
+      <p>3.Then press" update record" to save the record</p>
+</div>
+  
+    <!-- Search Student -->
+
+  <div class="content"> 
+  <label>Enrollment :</label>
+    <input type="text" id="enrollment"
+        placeholder="Enter Enrollment Number">
+
+           <button class="action-btn"   id="searchBtn">Search Student</button>
+
+    <hr>
+ </div>
+  
+    <!-- Update Form -->
+    <form id="updateForm">
+
+        <label>Student Name</label>
+        <input type="text" id="name" required>
+        <br><br>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+        <br><br>
+
+        <label>Course</label>
+        <input type="text" id="course" required>
+        <br><br>
+
+             <button class="action-btn"  type="submit">Update Record</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <script type="module" src="JS/updateRecord.js"></script>
+
+</body>
+</html>
