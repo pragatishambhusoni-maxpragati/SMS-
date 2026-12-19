@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Category Wise Students</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <h2>Student Management</h2>
+        <span>Admin Panel</span>
+    </header>
+
+    <div class="layout">
+
+        <aside class="sidebar">
+            <h3>Menu</h3>
+
+            <a href="index.html">Dashboard</a>
+            <a href="add-student.html">Add Student</a>
+            <a href="students.html">Students</a>
+            <a href="category-students.html">Category Records</a>
+        </aside>
+
+        <main class="content">
+
+            <h1>Category Wise Student Records</h1>
+
+            <label>Select Student Category</label>
+
+            <select id="category">
+                <option value="">Select Category</option>
+                <option value="OBC">OBC</option>
+                <option value="SC">SC</option>
+                <option value="ST">ST</option>
+            </select>
+
+            <button id="searchBtn">
+                Search Students
+            </button>
+
+            <p id="message"></p>
+
+            <h3 id="total"></h3>
+
+            <table border="1" cellpadding="10">
+
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Enrollment</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Course</th>
+                        <th>Semester</th>
+                        <th>Category</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                </tbody>
+
+            </table>
+
+        </main>
+
+    </div>
+
+    <script type="module" src="JS/category-students.js"></script>
+
+</body>
+</html>
