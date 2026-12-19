@@ -18,7 +18,7 @@ form.addEventListener("submit", async function(event) {
     const phone = document.getElementById("phone").value.trim();
     const course = document.getElementById("course").value;
     const semester = document.getElementById("semester").value;
-
+    const category = document.getElementById("category").value;
     // 2. Create student object
     const student = {
         name: name,
@@ -27,6 +27,7 @@ form.addEventListener("submit", async function(event) {
         phone: phone,
         course: course,
         semester: semester,
+        category: category,
         createdAt: new Date()
     };
 
